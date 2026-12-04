@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introdução</title>
+    <link rel="stylesheet" href="enig.css">
+
+    <style>
+    body{
+        margin: 0;
+        height: 100vh;
+        display: grid;
+        place-items: center;
+        background-color: black;
+        color: white;
+    }
+    .but{
+        width: 85px;
+        height: 43px;
+        display: flex;
+        align-items: center;
+        border:solid white 3px;    
+        color: white;
+        background-color: black;
+        font:normal 15px Arial;
+        margin: 15px auto 0 auto;
+        justify-content: center;
+    }
+    .but:active{
+        background-color: rgba(78, 78, 78, 0.81);
+    }
+
+    #b{
+        width: 300px;
+        height: 180px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border:solid white 3px;    
+        color: white;
+        background-color: black;
+        font:normal 30px Arial;
+    }
+
+    #b:active{
+        background-color: rgba(78, 78, 78, 0.81);
+    }
+
+    .int{
+        width: 500px;
+        height: auto;
+        background-color: black;
+        border: solid white 3px;
+        padding: 5px;
+    }
+
+    .text{
+        text-align: center;
+    }
+
+    @media screen and (max-width: 441px ) and (min-width: 394px) {
+        body{
+            margin: 0;
+            height: 100vh;
+            display: grid;
+            place-items: center;
+            background-color: black;
+            color: white;
+        }
+
+        #b{
+            width: 150px;
+            height: 90px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border:solid white 3px;    
+            color: white;
+            background-color: black;
+            font:normal 30px Arial;
+        }
+
+        #b:active{
+            background-color: rgba(78, 78, 78, 0.81);
+        }
+
+        .int{
+            width: auto;
+            height: auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: black;
+            border: solid white 3px;
+            padding: 8px;
+            font: normal 7px;
+        }
+
+        .text{
+            text-align: center;
+        }
+    }
+
+    @media screen and (max-width: 393px) and (min-width: 375px){
+        body{
+            height: 86vh;
+            display: grid;
+            place-items: center;
+            background-color: black;
+            color: white;
+    }
+        .but{
+            width: 85px;
+            height: 43px;
+            display: flex;
+            align-items: center;
+            border:solid white 3px;    
+            color: white;
+            background-color: black;
+            font:normal 15px Arial;
+            margin: 15px auto 0 auto;
+            justify-content: center;
+        }
+        .but:active{
+            background-color: rgba(78, 78, 78, 0.81);
+        }
+        #b{
+            width: 150px;
+            height: 90px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border:solid white 3px;    
+            color: white;
+            background-color: black;
+            font:normal 30px Arial;
+        }
+
+        #b:active{
+            background-color: rgba(78, 78, 78, 0.81);
+        }
+
+        .int{
+            width: 350px;
+            height: auto;
+            display: block;
+            margin: auto;
+            justify-content: center;
+            align-items: center;
+            background-color: black;
+            border: solid white 2px;
+            padding: 5px;
+            font-size: 13px;
+        }
+
+
+    }
+
+    @media screen and (max-width: 374px){
+        body{
+            height: 86vh;
+            display: grid;
+            place-items: center;
+            background-color: black;
+            color: white;
+    }
+        .but{
+            width: 85px;
+            height: 43px;
+            display: flex;
+            align-items: center;
+            border:solid white 3px;    
+            color: white;
+            background-color: black;
+            font:normal 15px Arial;
+            margin: 15px auto 0 auto;
+            justify-content: center;
+        }
+        .but:active{
+            background-color: rgba(78, 78, 78, 0.81);
+        }
+        #b{
+            width: 150px;
+            height: 90px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border:solid white 3px;    
+            color: white;
+            background-color: black;
+            font:normal 30px Arial;
+        }
+
+        #b:active{
+            background-color: rgba(78, 78, 78, 0.81);
+        }
+
+        .int{
+            width: 330px;
+            height: auto;
+            display: block;
+            margin: auto;
+            justify-content: center;
+            align-items: center;
+            background-color: black;
+            border: solid white 2px;
+            padding: 5px;
+            font-size: 13px;
+        }
+    }
+        .text{
+            text-align: center;
+        }
+
+
+    </style>
+
+
+</head>
+<body>
+    ETAPA 0/15
+    <input type="button" value="clique" id="b" onclick="div()">
+    <div id="div"></div>
+    <spam></spam>
+    
+    <script>
+    if (window.matchMedia("(max-width: 767px)").matches) {
+        alert("Este enigma funciona melhor em computadores");
+    }
+    
+    let num = 0
+    const crel = document.createElement("div")
+    const inp = document.createElement("input")
+    const text = document.createElement("p")   
+    
+    function div(){
+        if(num==0){
+            const div = document.getElementById('div');
+            crel.classList = "int"
+            crel.innerHTML = "• Este é um enigma de 15 etapas criado só pelo meme. <br> • Este enigma é recomendado para Computadores/Notebooks, apesar de ainda ser possível solucionar em Celulares/Tablets  <br> • O primeiro(a) a decifrar as 15 etapas vai ganhar alguma coisa (talvez). <br> • Decifre sozinho ou com amigos. <br> • Tudo pode ser usado para decifrar as etapas. <br> • Todas as etapas possuem uma informação no nome da guia da página  <br> • Para contato: etapa000@gmail.com <br> • Boa sorte. <br><br> =>Para avançar entre as fases você deve digitar a resposta e clicar no botão ENVIAR"
+            div.appendChild(crel)
+            div.appendChild(inp)
+            div.appendChild(text)
+            inp.type = "button"
+            inp.classList = "but"
+            inp.value = "Enviar"
+            text.classList = "text"
+            text.innerHTML = "Para avançar para a Etapa 1, clique no botão"
+            num++
+        }
+        else{
+            crel.remove()
+            inp.remove()
+            text.remove()
+            num--
+        }    
+    }
+    console.log("essa é a etapa 0, não tem nada aqui")
+    </script>
+</body>
+</html>
